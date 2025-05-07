@@ -1,3 +1,3 @@
 Welcome to the refactored-succotash wiki!
 
-his is just a library
+This is just a library no wiki needed at the moment
